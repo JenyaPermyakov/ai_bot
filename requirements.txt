@@ -1,0 +1,11 @@
+Django==5.2.5
+djangorestframework==3.16.1
+psycopg[binary]
+python-dotenv
+openai
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+python-telegram-bot
+gunicorn
